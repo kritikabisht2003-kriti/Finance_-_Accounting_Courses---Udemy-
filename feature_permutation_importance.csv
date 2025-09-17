@@ -1,0 +1,24 @@
+,importance
+num__num_reviews,1.220547457755251
+num__course_age_days,0.054717715053953474
+num__price,0.02255049081587195
+num__rating,0.018363167879755928
+num__num_published_lectures,0.008834030912263646
+num__title_word_count,0.0075234430567095
+cat__is_paid_False,0.0037320735707062737
+cat__category_simple_Marketing,0.0021903352153979207
+cat__category_simple_Project Management,0.0015124168291271944
+cat__is_paid_True,0.0010995150577200353
+cat__category_simple_Finance,0.0010123435812949722
+cat__category_simple_Other,0.0007137559324831511
+cat__title_has_finance_0,0.0005243355437296371
+cat__title_has_finance_1,0.0005170334306182966
+cat__category_simple_Data Science,0.0001847494306206232
+num__num_published_practice_tests,0.00014443547464757512
+cat__title_has_excel_1,8.331296345028826e-05
+cat__title_has_data_1,4.616937937009791e-05
+cat__category_simple_Spreadsheet/Excel,3.707683838131137e-05
+cat__category_simple_Data Visualization,3.457379014814022e-05
+cat__category_simple_Database/SQL,2.737056775471425e-05
+cat__title_has_excel_0,1.1776833765675398e-05
+cat__title_has_data_0,-3.4011609737594206e-05
